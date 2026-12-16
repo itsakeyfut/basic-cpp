@@ -6,7 +6,7 @@ Unreal Engine でのゲーム開発に必要な C++ を基礎からおさらい�
 
 ## 方針
 - 規格は C++23
-- ビルドと実行は [cuno](https://github.com/itsakeyfut/cuno) を使う
+- ビルドと実行は clang++ と Makefile (`make run 01_types/`) を使う
 - 1ディレクトリ1テーマ。各ディレクトリに main.cpp と README.md を置く
 - 各章の README は docs/template.md に従う
 - raw new / delete を避け、モダン C++ の書き方を標準にする
